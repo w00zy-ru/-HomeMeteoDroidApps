@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_message">Привет!</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="permission_text">Для работы приложения нужны разрешения</string>
+    <string name="open_settings">Открыть Настройки</string>
+    <string name="fail_network">Нет подключения к сети</string>
+    <string name="fail_http_connect">Ошибка связи с сервером</string>
+</resources>

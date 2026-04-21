@@ -1,0 +1,55 @@
+# --- Системные файлы и IDE ---
+.gradle/
+/build/
+!/build.gradle
+*.iml
+.idea/
+.DS_Store
+captures/
+externalNativeBuild/
+.cxx/
+local.properties
+
+# --- Папки модулей (app и другие) ---
+**/build/
+**/release/
+**/debug/
+
+screenshot/
+
+# --- Специфика Android (артефакты сборки) ---
+*.apk
+*.ap_
+*.aab
+*.dex
+*.keystore
+*.jks
+!debug.keystore # Если вы намеренно делитесь дебажным ключом
+
+# --- Логи и временные файлы ---
+*.log
+.navigation/
+
+# --- Google Services (если используете Firebase, лучше скрыть ключи) ---
+google-services.json
+# Локальные настройки (пароли, пути к SDK, ключи подписи)
+# НИКОГДА не пушьте эти файлы в репозиторий
+signing.properties
+
+# Файлы настроек Android Studio и IntelliJ IDEA
+*.iws
+.kotlin/
+
+# Логи и кэш системы
+.externalNativeBuild/
+.apple/
+
+# Специфичные файлы ОС
+Thumbs.db
+
+# Настройки профилировщика
+*.hprof
+
+# Временные файлы редакторов
+*.swp
+*~

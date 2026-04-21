@@ -1,0 +1,11 @@
+## Файл содержит ключи по умолчанию для приложения
+# вставьте содержимое в ваш local.properties
+# Исправьте значения на необходимые
+# HTTP_URL : хост по умолчанию для подключения
+# HTTP_SESSION_ID = любая строка идентифицирующая ваше приложение (uuidgen)
+# PUBLIC_KEY_HEX= 32 байта публичный ключ.  Создаем пару ключей,
+# Извлекаем RAW-байты (последние 32 байта из DER-структуры): openssl pkey -in public.pem -pubin -outform DER | tail -c 32 > public.key
+
+HTTP_URL="https://google.com/data.php"
+HTTP_SESSION_ID="c0c49a07-cc1b-4f8f-bd95-a94b480dad3f"
+PUBLIC_KEY_HEX=c11c273aea0450b6ab589dc62fb22a93494d5e3229548355ec6a7fb93d6d21f4

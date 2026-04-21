@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Разрешаем HTTP только для вашего конкретного домена -->
+        <domain includeSubdomains="true">f1242934.xsph.ru</domain>
+        <!-- Если используете локальные IP (например, .lan), добавьте их тоже -->
+        <domain includeSubdomains="true">orangepi.lan</domain>
+    </domain-config>
+</network-security-config>

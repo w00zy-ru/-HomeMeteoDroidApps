@@ -1,0 +1,21 @@
+syntax = "proto3";
+option java_package = "com.example.meteo"; // замените на свой пакет
+option java_multiple_files = true;
+
+message MeteoData {
+    uint32 id = 1;
+    float t_outdoor = 2;
+    float t_ext = 3;
+    float hum_outdoor = 4;
+    float hum_ext = 5;
+    float bat_ext = 6;
+    uint32 pressure = 7;
+    uint64 unix_time = 8;
+    string msg = 9;
+    uint64 sign_time = 10;
+}
+
+// Обязательно для парсинга массива через Retrofit
+message MeteoResponse {
+    repeated MeteoData items = 1;
+}
